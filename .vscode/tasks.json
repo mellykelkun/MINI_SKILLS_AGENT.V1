@@ -1,0 +1,30 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "IA Agents: Feature Pipeline",
+      "type": "shell",
+      "command": "python -m ia_agents.cli.main feature \"${input:featurePrompt}\" --target-path \"${workspaceFolder}\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "IA Agents: Doctor",
+      "type": "shell",
+      "command": "python -m ia_agents.cli.main doctor",
+      "problemMatcher": []
+    },
+    {
+      "label": "IA Agents: Models",
+      "type": "shell",
+      "command": "python -m ia_agents.cli.main models",
+      "problemMatcher": []
+    }
+  ],
+  "inputs": [
+    {
+      "id": "featurePrompt",
+      "type": "promptString",
+      "description": "Description de la feature a implementer"
+    }
+  ]
+}

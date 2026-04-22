@@ -1,0 +1,2 @@
+[console_scripts]
+ia-agents = ia_agents.cli.main:app

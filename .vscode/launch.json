@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "IA Agents CLI: Feature",
+      "type": "python",
+      "request": "launch",
+      "module": "ia_agents.cli.main",
+      "args": [
+        "feature",
+        "${input:featurePrompt}",
+        "--target-path",
+        "${workspaceFolder}"
+      ],
+      "console": "integratedTerminal",
+      "justMyCode": true
+    }
+  ],
+  "inputs": [
+    {
+      "id": "featurePrompt",
+      "type": "promptString",
+      "description": "Description de la feature"
+    }
+  ]
+}
